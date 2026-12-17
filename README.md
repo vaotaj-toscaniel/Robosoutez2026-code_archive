@@ -10,8 +10,8 @@ Postupně sebere všechny díly
 
 ### O softwaru
 Využívá 3 hlavní funkce:
--funkci pro zastavení motorů - stop_all_motors()
--funkci pro otočení o daný úhel - turn_by_angle(deg)
--funkci pro pojezd o danou vzdálenost - drive_distance(distance_mm, base_speed=250)
+- funkci pro zastavení motorů - stop_all_motors()
+- funkci pro otočení o daný úhel - turn_by_angle(deg)
+- funkci pro pojezd o danou vzdálenost - drive_distance(distance_mm, base_speed=250)
 
 Poslední dvě funkce přijímají i záporné hodnoty (např.: pro otočení opačným směrem nebo při couvání)
