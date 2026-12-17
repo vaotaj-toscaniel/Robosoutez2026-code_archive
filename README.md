@@ -15,3 +15,5 @@ Využívá 3 hlavní funkce:
 - funkci pro pojezd o danou vzdálenost - drive_distance(distance_mm, base_speed=250)
 
 Poslední dvě funkce přijímají i záporné hodnoty (např.: pro otočení opačným směrem nebo při couvání)
+
+Funkce drive() obsahuje instrukce pro robota které se postupně spustí. Zde můžete upravovat jeho pohyb pomocí předešlých 3 funkcí
